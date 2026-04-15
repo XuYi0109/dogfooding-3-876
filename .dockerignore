@@ -1,0 +1,11 @@
+**/.git
+**/.gitignore
+**/node_modules
+**/npm-debug.log
+**/target
+**/*.jar
+**/dist
+**/.DS_Store
+**/README.md
+**/BUGS_DOCUMENTATION.md
+**/*.md
