@@ -1,0 +1,8 @@
+com\taskmanager\repository\TaskRepository.class
+com\taskmanager\entity\Task.class
+com\taskmanager\config\DataInitializer.class
+com\taskmanager\service\TaskService.class
+com\taskmanager\entity\Task$Priority.class
+com\taskmanager\entity\Task$Status.class
+com\taskmanager\controller\TaskController.class
+com\taskmanager\TaskManagerApplication.class
