@@ -1,0 +1,9 @@
+target/
+!target/*.jar
+*.log
+*.class
+.git
+.gitignore
+*.md
+.idea
+*.iml
