@@ -1,0 +1,11 @@
+target/
+.idea/
+.mvn/
+.git/
+.gitignore
+*.md
+Dockerfile
+docker-compose.yml
+HELP.md
+.mvnw
+.mvnw.cmd
